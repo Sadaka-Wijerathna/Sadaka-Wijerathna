@@ -4,9 +4,9 @@
 [![Social banner for Sadaka-Wijerathna](https://github.com/Sadaka-Wijerathna/Sadaka-Wijerathna/blob/main/assets/header-banner.jpg)](https://github.com/Sadaka-Wijerathna)
 
 [![GitHub followers](https://img.shields.io/github/followers/Sadaka-Wijerathna?label=Followers&style=social)](https://github.com/Sadaka-Wijerathna)
-[![Profile Views](https://komarev.com/ghpvc/?username=Sadaka-Wijerathna&label=Profile%20Views&color=58a6ff&style=flat-square)](https://github.com/Sadaka-Wijerathna)
-[![Website](https://img.shields.io/badge/Website-sadaka.dev-3A66F5?style=flat-square)](https://sadaka.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sadaka-wijerathna)
+[![Profile Views](https://komarev.com/ghpvc/?username=Sadaka-Wijerathna&label=Profile%20Views&color=8b5a3c&style=flat-square)](https://github.com/Sadaka-Wijerathna)
+[![Website](https://img.shields.io/badge/Website-sadaka.dev-8b5a3c?style=flat-square)](https://sadaka.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-8b5a3c?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sadaka-wijerathna)
 [![GitHub Stars](https://img.shields.io/github/stars/Sadaka-Wijerathna?label=Stars&style=social)](https://github.com/Sadaka-Wijerathna)
 
 </div>
@@ -34,7 +34,7 @@ const sadaka = {
 ```
 
 <p align="center">
-  <a href="https://sadaka.dev"><img src="https://img.shields.io/badge/View_My_Work-sadaka.dev-3A66F5?style=for-the-badge&logo=vercel&logoColor=white" alt="View my work at sadaka.dev" /></a>
+  <a href="https://sadaka.dev"><img src="https://img.shields.io/badge/View_My_Work-sadaka.dev-8b5a3c?style=for-the-badge&logo=vercel&logoColor=white" alt="View my work at sadaka.dev" /></a>
 </p>
 
 <br>
@@ -91,13 +91,13 @@ const sadaka = {
 ## GitHub Analytics
 
 <div align="center">
-  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com?user=Sadaka-Wijerathna&hide_border=true&background=0D1117&stroke=58a6ff&ring=58a6ff&fire=ffa657&currStreakLabel=ffa657&sideNums=ffffff&currStreakNum=ffffff&dates=ffffff&sideLabels=ffffff" />
+  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com?user=Sadaka-Wijerathna&hide_border=true&background=0D1117&stroke=d9a06f&ring=d9a06f&fire=e3b68e&currStreakLabel=e3b68e&sideNums=ffffff&currStreakNum=ffffff&dates=ffffff&sideLabels=ffffff" />
 </div>
 
 <br>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sadaka-Wijerathna&bg_color=0D1117&color=58a6ff&line=58a6ff&point=FFFFFF&area=true&hide_border=true&area_color=58a6ff&title_color=58a6ff" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sadaka-Wijerathna&bg_color=0D1117&color=d9a06f&line=d9a06f&point=FFFFFF&area=true&hide_border=true&area_color=d9a06f&title_color=d9a06f" />
 </div>
 
 <br>
