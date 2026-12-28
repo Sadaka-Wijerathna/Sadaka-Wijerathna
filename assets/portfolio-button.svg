@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="64" viewBox="0 0 360 64" role="img" aria-label="View my portfolio at sadaka.dev">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3A66F5"/>
+      <stop offset="1" stop-color="#58A6FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="358" height="62" rx="31" fill="url(#g)"/>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#FFFFFF">
+    <text x="32" y="28" font-size="17" font-weight="700">View my portfolio</text>
+    <text x="32" y="48" font-size="14" opacity="0.92">sadaka.dev</text>
+  </g>
+  <circle cx="327" cy="32" r="21" fill="#FFFFFF"/>
+  <path d="M320.5 38.5 333 26M323 26h10v10" fill="none" stroke="#3A66F5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

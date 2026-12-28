@@ -33,7 +33,9 @@ const sadaka = {
 };
 ```
 
-**See my work: [sadaka.dev](https://sadaka.dev)**
+<p align="center">
+  <a href="https://sadaka.dev"><img src="assets/portfolio-button.svg" alt="View my portfolio at sadaka.dev" width="360" /></a>
+</p>
 
 <br>
 
