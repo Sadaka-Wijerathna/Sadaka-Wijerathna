@@ -95,7 +95,7 @@ const sadaka = {
 ## GitHub Analytics
 
 <div align="center">
-  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com?user=Sadaka-Wijerathna&hide_border=true&background=0D1117&stroke=d9a06f&ring=d9a06f&fire=e3b68e&currStreakLabel=e3b68e&sideNums=ffffff&currStreakNum=ffffff&dates=ffffff&sideLabels=ffffff" />
+  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com?user=Sadaka-Wijerathna&hide_border=true&background=0D1117&stroke=d9a06f&ring=d9a06f&fire=ff7a00&currStreakLabel=e3b68e&sideNums=ffffff&currStreakNum=ffffff&dates=ffffff&sideLabels=ffffff" />
 </div>
 
 <br>
