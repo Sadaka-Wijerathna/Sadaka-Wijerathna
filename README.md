@@ -44,8 +44,10 @@ const sadaka = {
 <!-- PROJECTS SECTION -->
 ## Projects
 
+<div align="center">
+
 | Project | What it is |
-| --- | --- |
+| :--- | :--- |
 | [**BuddyStore**](https://tgbuddy.store) | An online store that sells videos and delivers them automatically through a Telegram bot |
 | [**iTechLK**](https://itechlk.com) | An online tech store |
 | [**Frametoque & FT Studio AI**](https://frametoque.com) | A creative studio website with an AI tool that studies videos |
@@ -55,6 +57,8 @@ const sadaka = {
 | [**Science Society T-shirt Store**](https://ssdssc.com/tshirt) | A pre-order website with a T-shirt you can turn around |
 | [**DealSense**](https://github.com/Sadaka-Wijerathna/DealSense) | An AI price checker for Facebook Marketplace |
 | [**TGS Downloader Bot**](https://github.com/Sadaka-Wijerathna/tgs-downloader-bot) | A Telegram bot that downloads whole sticker packs in one ZIP file |
+
+</div>
 
 <br>
 
