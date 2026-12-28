@@ -34,7 +34,7 @@ const sadaka = {
 ```
 
 <p align="center">
-  <a href="https://sadaka.dev"><img src="assets/portfolio-button.svg" alt="View my portfolio at sadaka.dev" width="360" /></a>
+  <a href="https://sadaka.dev"><img src="https://img.shields.io/badge/View_My_Work-sadaka.dev-3A66F5?style=for-the-badge&logo=vercel&logoColor=white" alt="View my work at sadaka.dev" /></a>
 </p>
 
 <br>
