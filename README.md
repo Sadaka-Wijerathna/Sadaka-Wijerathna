@@ -21,7 +21,7 @@ const sadaka = {
   name:       "Sadaka Wijerathna",
   role:       "Full-Stack Developer & AI Builder",
   location:   "Sri Lanka 🇱🇰",
-  education:  "BSc in Computer Science",
+  education:  "BSc in Computer Science (studying)",
   website:    "https://sadaka.dev",
   builds:     ["Websites", "Online Stores", "AI Tools", "Bots"],
   mainStack:  ["TypeScript", "Next.js", "React", "Node.js", "Python"],
