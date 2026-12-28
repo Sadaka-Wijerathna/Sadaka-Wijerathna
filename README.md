@@ -48,7 +48,10 @@ const sadaka = {
 | --- | --- |
 | [**BuddyStore**](https://tgbuddy.store) | An online store that sells videos and delivers them automatically through a Telegram bot |
 | [**iTechLK**](https://itechlk.com) | An online tech store |
+| [**Frametoque & FT Studio AI**](https://frametoque.com) | A creative studio website with an AI tool that studies videos |
 | [**ESPER Awards '27**](https://ssdssc.com/esper) | A school science awards website with online entry forms |
+| [**Evolvion**](https://ssdssc.com/evo) | An event website for a school quiz competition, with online registration |
+| [**IgniteRC**](https://ssdssc.com/igniterc) | An event website for a school RC car race |
 | [**Science Society T-shirt Store**](https://ssdssc.com/tshirt) | A pre-order website with a T-shirt you can turn around |
 | [**DealSense**](https://github.com/Sadaka-Wijerathna/DealSense) | An AI price checker for Facebook Marketplace |
 | [**TGS Downloader Bot**](https://github.com/Sadaka-Wijerathna/tgs-downloader-bot) | A Telegram bot that downloads whole sticker packs in one ZIP file |
