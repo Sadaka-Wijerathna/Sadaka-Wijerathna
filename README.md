@@ -46,17 +46,18 @@ const sadaka = {
 
 <div align="center">
 
-| Project | What it is |
-| :--- | :--- |
-| [**BuddyStore**](https://tgbuddy.store) | An online store that sells videos and delivers them automatically through a Telegram bot |
-| [**iTechLK**](https://itechlk.com) | An online tech store |
-| [**Frametoque & FT Studio AI**](https://frametoque.com) | A creative studio website with an AI tool that studies videos |
-| [**ESPER Awards '27**](https://ssdssc.com/esper) | A school science awards website with online entry forms |
-| [**Evolvion**](https://ssdssc.com/evo) | An event website for a school quiz competition, with online registration |
-| [**IgniteRC**](https://ssdssc.com/igniterc) | An event website for a school RC car race |
-| [**Science Society T-shirt Store**](https://ssdssc.com/tshirt) | A pre-order website with a T-shirt you can turn around |
-| [**DealSense**](https://github.com/Sadaka-Wijerathna/DealSense) | An AI price checker for Facebook Marketplace |
-| [**TGS Downloader Bot**](https://github.com/Sadaka-Wijerathna/tgs-downloader-bot) | A Telegram bot that downloads whole sticker packs in one ZIP file |
+<table>
+  <tr><th align="left" width="200">Project</th><th align="left">What it is</th></tr>
+  <tr><td><a href="https://tgbuddy.store"><img src="assets/projects/buddystore.svg" alt="BuddyStore" align="absmiddle" /></a></td><td>An online store that sells videos and delivers them automatically through a Telegram bot</td></tr>
+  <tr><td><a href="https://itechlk.com"><img src="assets/projects/itechlk.svg" alt="iTechLK" align="absmiddle" /></a></td><td>An online tech store</td></tr>
+  <tr><td><a href="https://frametoque.com"><img src="assets/projects/frametoque-ft-studio-ai.svg" alt="Frametoque &amp; FT Studio AI" align="absmiddle" /></a></td><td>A creative studio website with an AI tool that studies videos</td></tr>
+  <tr><td><a href="https://ssdssc.com/esper"><img src="assets/projects/esper-awards-27.svg" alt="ESPER Awards &#x27;27" align="absmiddle" /></a></td><td>A school science awards website with online entry forms</td></tr>
+  <tr><td><a href="https://ssdssc.com/evo"><img src="assets/projects/evolvion.svg" alt="Evolvion" align="absmiddle" /></a></td><td>An event website for a school quiz competition, with online registration</td></tr>
+  <tr><td><a href="https://ssdssc.com/igniterc"><img src="assets/projects/igniterc.svg" alt="IgniteRC" align="absmiddle" /></a></td><td>An event website for a school RC car race</td></tr>
+  <tr><td><a href="https://ssdssc.com/tshirt"><img src="assets/projects/science-society-t-shirt-store.svg" alt="Science Society T-shirt Store" align="absmiddle" /></a></td><td>A pre-order website with a T-shirt you can turn around</td></tr>
+  <tr><td><a href="https://github.com/Sadaka-Wijerathna/DealSense"><img src="assets/projects/dealsense.svg" alt="DealSense" align="absmiddle" /></a></td><td>An AI price checker for Facebook Marketplace</td></tr>
+  <tr><td><a href="https://github.com/Sadaka-Wijerathna/tgs-downloader-bot"><img src="assets/projects/tgs-downloader-bot.svg" alt="TGS Downloader Bot" align="absmiddle" /></a></td><td>A Telegram bot that downloads whole sticker packs in one ZIP file</td></tr>
+</table>
 
 </div>
 
