@@ -16,9 +16,24 @@
 <!-- ABOUT ME SECTION -->
 ## About Me
 
-**Full-stack developer in Sri Lanka.** I build websites, AI tools & Bots for businesses in Sri Lanka and other countries.
+```typescript
+const sadaka = {
+  name:       "Sadaka Wijerathna",
+  role:       "Full-Stack Developer & AI Builder",
+  location:   "Sri Lanka 🇱🇰",
+  education:  "BSc in Computer Science",
+  website:    "https://sadaka.dev",
+  builds:     ["Websites", "Online Stores", "AI Tools", "Bots"],
+  mainStack:  ["TypeScript", "Next.js", "React", "Node.js", "Python"],
+  learning:   ["System Design", "Cloud Architecture", "AI/ML"],
+  passions:   ["Clean Code", "Open Source", "Problem Solving"],
+  goals2027:  ["Contribute to 5+ OSS projects", "Ship a SaaS product"],
+  openTo:     "New projects",
+  funFact:    "I debug with console.log and I'm not ashamed 😅",
+};
+```
 
-See my work: **[sadaka.dev](https://sadaka.dev)**
+**See my work: [sadaka.dev](https://sadaka.dev)**
 
 <br>
 
