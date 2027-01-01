@@ -55,6 +55,7 @@ const sadaka = {
   <tr><td><a href="https://ssdssc.com/evo"><img src="assets/projects/evolvion.svg" alt="Evolvion" align="absmiddle" /></a></td><td>An event website for a school quiz competition, with online registration</td></tr>
   <tr><td><a href="https://ssdssc.com/igniterc"><img src="assets/projects/igniterc.svg" alt="IgniteRC" align="absmiddle" /></a></td><td>An event website for a school RC car race</td></tr>
   <tr><td><a href="https://ssdssc.com/tshirt"><img src="assets/projects/science-society-t-shirt-store.svg" alt="Science Society T-shirt Store" align="absmiddle" /></a></td><td>A pre-order website with a T-shirt you can turn around</td></tr>
+  <tr><td><a href="https://notes-lk1.vercel.app"><img src="assets/projects/notes-lk.svg" alt="NOTES LK" align="absmiddle" /></a></td><td>A website for a handwritten notes service, with a price calculator</td></tr>
   <tr><td><a href="https://github.com/Sadaka-Wijerathna/DealSense"><img src="assets/projects/dealsense.svg" alt="DealSense" align="absmiddle" /></a></td><td>An AI price checker for Facebook Marketplace</td></tr>
   <tr><td><a href="https://github.com/Sadaka-Wijerathna/tgs-downloader-bot"><img src="assets/projects/tgs-downloader-bot.svg" alt="TGS Downloader Bot" align="absmiddle" /></a></td><td>A Telegram bot that downloads whole sticker packs in one ZIP file</td></tr>
 </table>
